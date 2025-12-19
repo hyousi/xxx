@@ -1,0 +1,30 @@
+{
+  "name": "webdav-cron",
+  "version": "1.0.0",
+  "description": "WebDAV cron job scheduler",
+  "type": "module",
+  "scripts": {
+    "cron": "bun run webdav-cron.ts",
+    "setup-cron": "bash setup-cron.sh",
+    "test": "bun test",
+    "test:list": "bun test list.test.ts"
+  },
+  "keywords": [
+    "webdav",
+    "cron",
+    "scheduler"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "webdav": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/bun": "latest"
+  },
+  "private": true,
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
